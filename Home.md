@@ -2,7 +2,6 @@
 
 # Welcome to the ESP32-DHT-OLED-Arduino-Cloud-Monitoring Wiki! 🌡️💧
 
-Wikis provide a place in your repository to lay out the roadmap of your project, show the current status, and document software better, together.
 
 ## 📜 Table of Contents
 
