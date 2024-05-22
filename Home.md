@@ -209,5 +209,3 @@ Check the connections between the DHT sensor and the ESP32. Make sure the sensor
 We welcome contributions! Please fork this repository, create a new branch, and submit a pull request with your changes. For major changes, please open an issue first to discuss what you would like to change.
 
 ---
-
-This wiki format is clear, organized, and up-to-date, making it easy for others to navigate and contribute to your project.
