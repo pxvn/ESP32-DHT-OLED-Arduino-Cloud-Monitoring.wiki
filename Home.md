@@ -1,30 +1,13 @@
+# ESP32-DHT-OLED-Arduino-Cloud-Monitoring Wiki 🌡️💧
 
+This project is a system for monitoring temperature and humidity using an ESP32, a DHT sensor, and an OLED display. Data is sent to the Arduino IoT Cloud for remote monitoring.
 
-# Welcome to the ESP32-DHT-OLED-Arduino-Cloud-Monitoring Wiki! 🌡️💧
+## Features
 
+- Real-time temperature and humidity monitoring
+- OLED display for local data visualization
+- Remote monitoring through Arduino IoT Cloud
 
-## 📜 Table of Contents
-
-1. [Project Overview](#project-overview)
-2. [Getting Started](#getting-started)
-3. [Installation Guide](#installation-guide)
-4. [Usage Instructions](#usage-instructions)
-5. [Code Explanation](#code-explanation)
-6. [Frequently Asked Questions (FAQ)](#frequently-asked-questions-faq)
-7. [Contributing](#contributing)
-
-## 📈 Project Overview
-
-The ESP32-DHT-OLED-Arduino-Cloud-Monitoring project is a comprehensive system for monitoring temperature and humidity using an ESP32 microcontroller, a DHT sensor, and an OLED display. Data is also sent to the Arduino IoT Cloud for remote monitoring. This project demonstrates real-time data acquisition, local display, and cloud integration.
-
-![System Overview](images/system_overview.png)
-
-### Features
-
-- **Real-time temperature and humidity monitoring**
-- **OLED display for local data visualization**
-- **Remote monitoring through Arduino IoT Cloud**
-- **Easy to set up and use**
 
 ## 🚀 Getting Started
 
@@ -193,18 +176,12 @@ void onHumidityChange() {
   - Prints and displays sensor readings.
 - **onTEMPChange & onHumidityChange**: Placeholder functions for handling changes in temperature and humidity reported to the IoT Cloud.
 
-## ❓ Frequently Asked Questions (FAQ)
+## FAQ
 
-### How do I troubleshoot connection issues?
+- Connection issues: Check your Wi-Fi and Arduino IoT Cloud setup.
+- Invalid readings: Check the DHT sensor connections and pin definitions.
 
-Ensure the ESP32 is properly connected to your Wi-Fi network and that the credentials are correct. Also, verify that the Arduino IoT Cloud setup is correct and the device is online.
-
-### What should I do if the sensor readings are invalid?
-
-Check the connections between the DHT sensor and the ESP32. Make sure the sensor is correctly wired and the pin definitions in the code match your setup.
-
-## 🤝 Contributing
-
-We welcome contributions! Please fork this repository, create a new branch, and submit a pull request with your changes. For major changes, please open an issue first to discuss what you would like to change.
+### Contributing
+- We welcome contributions! Fork the repository, create a new branch, and submit a pull request.
 
 ---
